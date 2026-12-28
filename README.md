@@ -9,6 +9,7 @@ I'm Hitesh Rana, a backend engineer at Mercari. Outside work, I build backend sy
 - [sourcecollector](https://github.com/hitesh22rana/sourcecollector) - a Go CLI that bundles source files into one text file to share codebase context with AI tools.
 - [mq](https://github.com/hitesh22rana/mq) - a pull-based gRPC message broker with batched reads, write-ahead logging, and consumer-controlled backpressure.
 - [SoundScripter](https://github.com/hitesh22rana/SoundScripter) - automates audio and video transcription through a distributed workflow.
+- [wallcron](https://github.com/hitesh22rana/wallcron) - Five-field cron parser and occurrence engine for Go with deterministic parsing, versioned canonical identity and explicit DST semantics.
 
 ### Some things I like to do
 
