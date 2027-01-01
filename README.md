@@ -1,6 +1,6 @@
 ### Hey there
 
-I'm Hitesh Rana, an SDE-2 (Backend) at Mercari, working on microservices and distributed systems for marketplace fraud and risk. Outside work, I build backend systems and developer tools, mostly in Go. Based in Bengaluru, India.
+I'm Hitesh Rana, a backend engineer building distributed systems and developer tools, mostly in Go.
 
 ### Things I've built
 
